@@ -52,7 +52,7 @@ Shader "Liam/Water"
 
             half4 frag(Varyings IN) : SV_Target
             {
-                float2 scrolledUV = IN.uv + float2(_ScrollX, _ScrollY) * _Time.y;
+                float2 scrolledUV = IN.uv + float2(_ScrollX, _ScrollY) * sin(_Time.y);
 
                 half4 finalTex = SAMPLE_TEXTURE2D(_MainTex, sampler_MainTex, scrolledUV);
 

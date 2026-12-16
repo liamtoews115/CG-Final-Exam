@@ -81,10 +81,12 @@ Shader "Liam/Hologram"
                 half fresnel = pow(1.0 - saturate(dot(viewDirWS, normalWS)), _FresnelPower);
                 half3 fresnelColor = _FresnelColor.rgb * fresnel * _RimIntensity;
                 
-                float lineValue = sin(IN.positionOS.y * _LineFrequency + _Time.y * _LineSpeed);
-                half3 lineColor = _LineColor.rgb * step(0.5, lineValue);  // Creates sharp scan lines
+                float lineValue = sin(IN.positionOS.y * _LineFrequency + sin(_Time.y) * _LineSpeed);
+                float lineValue2 = sin(IN.positionOS.y * _LineFrequency - sin(_Time.y) * _LineSpeed);
+                half3 lineColor = _LineColor.rgb * step(0.5, lineValue);  
+                half3 lineColor2 = _LineColor.rgb * step(0.5, lineValue2);  
                 
-                half3 finalColor = texColor.rgb + fresnelColor + lineColor;
+                half3 finalColor = texColor.rgb + fresnelColor + lineColor + lineColor2;
                 
                 return half4(finalColor, _Transparency);
             }
