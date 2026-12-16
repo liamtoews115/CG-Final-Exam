@@ -5,7 +5,8 @@ public class Player : MonoBehaviour
 {
     Rigidbody rb;
     public GameObject projectile;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    public GameObject sword;
+    public bool fire;   
     void Start()
     {
         rb = GetComponent<Rigidbody>();
@@ -33,7 +34,13 @@ public class Player : MonoBehaviour
         if (Input.GetMouseButtonDown(0))
         {
             Debug.Log("Mouse Down");
+            Instantiate(sword, transform.position + new Vector3(0.4f,0.2f,0), sword.transform.rotation);
+        }
+
+        if (fire)
+        {
             Instantiate(projectile, transform.position, transform.rotation);
+            fire = false;
         }
     }
 }
