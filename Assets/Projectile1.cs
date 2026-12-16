@@ -25,6 +25,5 @@ public class Projectile1 : MonoBehaviour
     void OnCollisionEnter(Collision collision)
     {
         Destroy(gameObject);
-        Destroy(collision.gameObject);
     }
 }
