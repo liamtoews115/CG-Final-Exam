@@ -2,7 +2,7 @@ Shader "Liam/Decal"
 {
     Properties
     {
-        _MainTex ("Main Texture", 2D) = "white" {}  
+        _MainTex ("Texture", 2D) = "white" {}  
         _DecalTex ("Decal Texture", 2D) = "white" {}  
         [Toggle] _ShowDecal ("Show Decal?", Float) = 0 
     }

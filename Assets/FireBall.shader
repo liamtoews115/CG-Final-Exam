@@ -2,8 +2,8 @@ Shader "Liam/FireBall"
 {
     Properties
     {
-        [MainColor] _BaseColor("Base Color", Color) = (1, 1, 1, 1)
-        [MainTexture] _BaseMap("Base Map", 2D) = "white" {}
+        _MainColor("Color", Color) = (1, 1, 1, 1)
+        _MainText("Texture", 2D) = "white" {}
         
         _ScrollX ("Scroll X", Range(-5,5)) = 1
         _ScrollY ("Scroll Y", Range(-5,5)) = 1
@@ -45,15 +45,15 @@ Shader "Liam/FireBall"
                 float3 normalWS : TEXCOORD2;
             };
 
-            TEXTURE2D(_BaseMap);
-            SAMPLER(sampler_BaseMap);
+            TEXTURE2D(_MainText);
+            SAMPLER(sampler_MainText);
             
             float _ScrollX;
             float _ScrollY;
 
             CBUFFER_START(UnityPerMaterial)
-                half4 _BaseColor;
-                float4 _BaseMap_ST;
+                half4 _MainColor;
+                float4 _MainText_ST;
                 float4 _RimColor;
                 float _RimPower;
                 float _RimStrength;
@@ -69,7 +69,7 @@ Shader "Liam/FireBall"
                 OUT.positionWS = posWS;
                 OUT.normalWS = nrmWS;
                 OUT.positionHCS = TransformWorldToHClip(posWS);
-                OUT.uv = TRANSFORM_TEX(IN.uv, _BaseMap);
+                OUT.uv = TRANSFORM_TEX(IN.uv, _MainText);
                 
                 return OUT;
             }
@@ -78,8 +78,8 @@ Shader "Liam/FireBall"
             {
                 float2 scrolledUV = IN.uv + float2(_ScrollX, _ScrollY) * _Time.y;
                 
-                half4 finalTex  = SAMPLE_TEXTURE2D(_BaseMap, sampler_BaseMap, scrolledUV);
-                half3 color = finalTex * _BaseColor.rgb;
+                half4 finalTex  = SAMPLE_TEXTURE2D(_MainText, sampler_MainText, scrolledUV);
+                half3 color = finalTex * _MainColor.rgb;
                 
                 
                 float3 viewDirWS = GetWorldSpaceViewDir(IN.positionWS);

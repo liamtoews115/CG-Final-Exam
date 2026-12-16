@@ -2,7 +2,7 @@ Shader "Liam/Hologram"
 {
     Properties
     {
-        _MainTex ("Main Texture", 2D) = "white" {}  
+        _MainTex ("Texture", 2D) = "white" {}  
         _LineColor ("Line Color", Color) = (0, 1, 1, 1)  
         _LineSpeed ("Line Speed", Float) = 1.0  
         _LineFrequency ("Line Frequency", Float) = 10.0  
