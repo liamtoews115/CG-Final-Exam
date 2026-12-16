@@ -29,13 +29,13 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _FresnelPower: 2
-    - _LineFrequency: 10
-    - _LineSpeed: 1
-    - _RimIntensity: 1.5
-    - _Transparency: 0.5
+    - _FresnelPower: 5
+    - _LineFrequency: 239.27
+    - _LineSpeed: 49.9
+    - _RimIntensity: 11.5
+    - _Transparency: 0.738
     m_Colors:
-    - _FresnelColor: {r: 0, g: 0.8, b: 1, a: 1}
+    - _FresnelColor: {r: 0.122641385, g: 0.5220744, b: 1, a: 1}
     - _LineColor: {r: 0, g: 1, b: 1, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
