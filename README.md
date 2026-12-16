@@ -25,3 +25,7 @@ Fresnel Shader. I decided that I wanted to add a shader to the enemies fireball 
 
 
 Addition 2:
+Decal. The final Shader I decided to add is the decal shader. This one I added because it emulates the old style of gaming where the screen was thin so they had their logo or icon on the side. So you could put the Dog on the side to replicate what it shown in the scene, it can also be used for the top UI bar for the background of it or some other aspects of that top bar. This one is a simple decal as it does not need anything fancy as it does its job pretty basically.
+
+<img width="272" height="344" alt="image" src="https://github.com/user-attachments/assets/ac4b4c3b-ceae-4ee8-87d8-04f822746657" />
+
