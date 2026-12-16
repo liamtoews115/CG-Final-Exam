@@ -17,5 +17,11 @@ For the characters weapon the launch a projectile when the sword does not immedi
 
 
 Addition 1:
+Fresnel Shader. I decided that I wanted to add a shader to the enemies fireball move. I wanted it to be a glowing ball, so I added the Fresnel, and I wanted the fire to look alive so I combed it with a texture slider so the fire looks like it moves and glows to appear like a proper fireball attack. I multiplied these two shaders together to get my desired outcomes that I believe properly fits the environment.
+
+<img width="270" height="357" alt="image" src="https://github.com/user-attachments/assets/a7657911-0dfa-42f4-a49a-44f6c76c32dc" />
+
+<img width="435" height="240" alt="image" src="https://github.com/user-attachments/assets/a0768845-1398-4fa2-ae74-3e89d7034c2e" />
+
 
 Addition 2:
