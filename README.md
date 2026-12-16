@@ -8,6 +8,13 @@ So for starters the use of this one is quite obvious the game shows the backgrou
 
 
 Hologram:
+For the characters weapon the launch a projectile when the sword does not immediately hit something so I decided since its described as an energy projectile that would be perfect for a bit of a hologram shader. This shader mimics the energy style where the projectile is slightly see through and has a more techy vibe to it. It looks as if it fluctuates in power with the lines moving about the ball. Rather then the normal hologram I have a small change having the hologram lines moving both up and down to mimic more energy in the weapon. To do this I make two sets of lines and have one multiply by sin and one by negative sin of time, instead of just adding time.
+
+<img width="272" height="368" alt="image" src="https://github.com/user-attachments/assets/d2a3c07c-5aad-4175-bd6f-31ff8c2a40db" />
+
+
+<img width="542" height="80" alt="image" src="https://github.com/user-attachments/assets/86c824e4-d071-42b3-91e4-ad7ae67f3a24" />
+
 
 Addition 1:
 
